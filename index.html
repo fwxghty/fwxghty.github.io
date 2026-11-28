@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Формула-1: Технічний регламент 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="wrapper header-flex">
+      <div class="brand">APEX<span>26</span></div>
+      <nav class="menu">
+        <a href="#changes">Головні зміни</a>
+        <a href="#wings">Аеродинаміка</a>
+        <a href="#specs">Таблиця 2025/2026</a>
+        <a href="#project-files">Матеріали</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="intro">
+    <div class="wrapper">
+      <p class="tag">Сезон 2026 • Огляд регламенту FIA</p>
+      <h1>Нова ера Формули-1: гібрид 50/50 та активна аеродинаміка</h1>
+      <p class="intro-text">
+        У 2026 році чемпіонат переходить на нові правила: боліди стали легшими та компактнішими, 
+        потужність електромотора зросла майже втричі, а звичну систему DRS замінили рухомі крила.
+      </p>
+      <div class="intro-buttons">
+        <a href="#wings" class="btn-red">Режими крил</a>
+        <a href="#specs" class="btn-dark">Порівняти боліди</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="changes" class="block">
+    <div class="wrapper">
+      <h2>Що змінилося у конструкції</h2>
+      <p class="subtitle">Три основні інженерні рішення нового покоління машин</p>
+      
+      <div class="cards-grid">
+        <div class="info-card">
+          <span class="big-number">350 кВт</span>
+          <h3>Потужність MGU-K</h3>
+          <p>Електрична складова зросла зі 120 до 350 кВт і тепер дає майже половину загальної потужності разом із турбомотором V6 (400 кВт).</p>
+        </div>
+        <div class="info-card">
+          <span class="big-number">-30 кг</span>
+          <h3>Менша вага та габарити</h3>
+          <p>Мінімальна маса становить 768 кг. Колісну базу вкоротили на 200 мм, а ширину зменшили на 100 мм для кращої маневреності.</p>
+        </div>
+        <div class="info-card">
+          <span class="big-number">100%</span>
+          <h3>Синтетичне пальне</h3>
+          <p>Усі команди використовують повністю відновлюване пальне, а складний тепловий генератор MGU-H прибрали для здешевлення моторів.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="wings" class="block">
+    <div class="wrapper">
+      <h2>Як працюють активні крила</h2>
+      <p class="subtitle">Оберіть режим, щоб подивитися налаштування аеродинаміки на різних ділянках траси</p>
+
+      <div class="aero-panel">
+        <div class="aero-buttons">
+          <button type="button" class="mode-btn active" onclick="changeMode('z', this)">Z-Mode (Повороти)</button>
+          <button type="button" class="mode-btn" onclick="changeMode('x', this)">X-Mode (Прямі)</button>
+          <button type="button" class="mode-btn" onclick="changeMode('override', this)">Manual Override (Обгін)</button>
+        </div>
+
+        <div class="aero-body">
+          <div class="aero-info">
+            <h3 id="mode-heading">Z-Mode — максимальна притискна сила</h3>
+            <p id="mode-text">
+              Закрилки переднього і заднього антикрил закриті. Це основний режим для проходження поворотів 
+              та зон гальмування, де машині потрібне максимальне зчеплення з трасою.
+            </p>
+          </div>
+          <ul class="aero-list">
+            <li><span>Крила:</span> <b id="val-wings">Закриті</b></li>
+            <li><span>Опір повітря:</span> <b id="val-drag">Високий (100%)</b></li>
+            <li><span>Де вмикається:</span> <b id="val-where">Повороти та гальмування</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="specs" class="block">
+    <div class="wrapper">
+      <h2>Порівняння регламентів 2025 та 2026</h2>
+      <p class="subtitle">Основні технічні відмінності двох поколінь болідів</p>
+
+      <div class="table-box">
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>Характеристика</th>
+              <th>Регламент 2022–2025</th>
+              <th>Регламент 2026</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Мінімальна маса</td>
+              <td>798 кг</td>
+              <td class="accent-cell">768 кг (-30 кг)</td>
+            </tr>
+            <tr>
+              <td>Довжина бази / ширина</td>
+              <td>3600 мм / 2000 мм</td>
+              <td class="accent-cell">3400 мм / 1900 мм</td>
+            </tr>
+            <tr>
+              <td>Бензиновий двигун (ДВЗ)</td>
+              <td>~550 кВт (750 к.с.)</td>
+              <td class="accent-cell">400 кВт (544 к.с.)</td>
+            </tr>
+            <tr>
+              <td>Електромотор (MGU-K)</td>
+              <td>120 кВт (163 к.с.)</td>
+              <td class="accent-cell">350 кВт (476 к.с.)</td>
+            </tr>
+            <tr>
+              <td>Генератор MGU-H</td>
+              <td>Використовується</td>
+              <td class="accent-cell">Відсутній</td>
+            </tr>
+            <tr>
+              <td>Допомога при обгоні</td>
+              <td>DRS (відставання менше 1 с)</td>
+              <td class="accent-cell">X-Mode на прямих + Manual Override</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="project-files" class="block">
+    <div class="wrapper">
+      <h2>Матеріали цифрового проєкту</h2>
+      <p class="subtitle">Графічна та мультимедійна частини роботи</p>
+
+      <div class="files-grid">
+        <div class="file-card">
+          <!-- Коли зробиш картинку, заміни блок нижче на: <img src="infographic.png" alt="Інфографіка F1 2026" class="preview-img"> -->
+          <div class="img-stub">Місце для банера або інфографіки (Figma)</div>
+          <h3>Графічний дизайн</h3>
+          <p>Логотип проєкту APEX 26 та інфографіка з основними характеристиками нового боліда.</p>
+        </div>
+
+        <div class="file-card">
+          <div class="img-stub">Місце для відеоогляду (CapCut, 45 сек)</div>
+          <h3>Відеоролик</h3>
+          <p>Короткий ролик із демонстрацією роботи активної аеродинаміки на колі.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bottom-bar">
+    <div class="wrapper">
+      <p>Індивідуальний цифровий проєкт «Від ідеї до реалізації» • Виконав: Свіренко Кирило, гр. 401-ТК</p>
+      <p class="sources">Джерела даних: <a href="https://www.fia.com" target="_blank">fia.com</a>, <a href="https://www.formula1.com" target="_blank">formula1.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function changeMode(mode, clickedBtn) {
+      var buttons = document.querySelectorAll('.mode-btn');
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove('active');
+      }
+      clickedBtn.classList.add('active');
+
+      var heading = document.getElementById('mode-heading');
+      var text = document.getElementById('mode-text');
+      var wings = document.getElementById('val-wings');
+      var drag = document.getElementById('val-drag');
+      var where = document.getElementById('val-where');
+
+      if (mode === 'z') {
+        heading.innerText = 'Z-Mode — максимальна притискна сила';
+        text.innerText = 'Закрилки переднього і заднього антикрил закриті. Це основний режим для проходження поворотів та зон гальмування, де машині потрібне максимальне зчеплення з трасою.';
+        wings.innerText = 'Закриті';
+        drag.innerText = 'Високий (100%)';
+        where.innerText = 'Повороти та гальмування';
+      } else if (mode === 'x') {
+        heading.innerText = 'X-Mode — мінімальний опір повітря';
+        text.innerText = 'На прямих ділянках траси пілот відкриває елементи переднього та заднього крил. Лобовий опір падає до 55%, що дозволяє швидше розганятися на прямих.';
+        wings.innerText = 'Відкриті';
+        drag.innerText = 'Знижений (-55%)';
+        where.innerText = 'Усі довгі прямі';
+      } else if (mode === 'override') {
+        heading.innerText = 'Manual Override — режим для обгону';
+        text.innerText = 'Якщо пілот їде менше ніж у секунді позаду суперника, він отримує повну електричну потужність 350 кВт до 337 км/год, тоді як у машини попереду віддача батареї знижується після 290 км/год.';
+        wings.innerText = 'X-Mode + повний заряд';
+        drag.innerText = 'Мінімальний + 350 кВт';
+        where.innerText = 'Атака на прямій (< 1 с)';
+      }
+    }
+  </script>
+</body>
+</html>
